@@ -1,0 +1,27 @@
+# Existing dictionary words to tag as curse words (hidden when the Curse toggle is off).
+# Words matching the pattern in scripts/build.mjs are tagged automatically.
+damn
+damned
+dammit
+ass
+asses
+piss
+pissed
+pissing
+crap
+crappy
+dick
+dicks
+dickhead
+prick
+pricks
+bastard
+bastards
+bollocks
+wanker
+douche
+jackass
+dumbass
+badass
+smartass
+horseshit

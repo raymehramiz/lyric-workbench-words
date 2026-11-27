@@ -1,0 +1,7 @@
+{
+  "name": "lyric-workbench-words",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node scripts/build.mjs" },
+  "dependencies": { "cmu-pronouncing-dictionary": "3.0.0", "wordlist-english": "1.2.1" }
+}

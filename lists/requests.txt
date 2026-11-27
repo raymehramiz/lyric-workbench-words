@@ -1,0 +1,2 @@
+# Add words you want in the dictionary, one per line (optionally: word<TAB>how it sounds / what it rhymes with).
+# The next scheduled update adds them and clears this file.
